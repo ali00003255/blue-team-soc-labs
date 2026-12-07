@@ -42,3 +42,9 @@ To prevent lateral movement and further data loss, the following actions were re
 4. Tier 2 Forensic Triage: Escalate for deep-dive memory/disk forensics, scope assessment across adjacent subnet hosts, and backup integrity verification.
 
 ---
+
+📸 Investigation Evidence
+
+![Security Cases Queue](screencapture-security-microsoft-casesv2-2026-12-06-13_00_13.png)
+![Incident 2 Investigation](screencapture-security-microsoft-casesv2-incident-2-2026-12-06-13_02_15.png)
+![Defender Incident Overview](<WhatsApp Image 2026-12-07 at 8.53.52 AM.jpeg>)
