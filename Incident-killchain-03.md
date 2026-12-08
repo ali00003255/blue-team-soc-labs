@@ -160,9 +160,12 @@ Incident triage and prioritisation, alert correlation, MITRE ATT&CK mapping, att
 
 ## Proof of work
 
-![Attack graph and case details](screenshots/01-attack-graph.png)
-![Cases queue](screenshots/02-cases-queue.png)
-![Alerts in the incident](screenshots/03-alerts.png)
+![Attack graph and case details](screencapture-security-microsoft-casesv2-2026-12-07-15_42_23.png)
+![Cases detail and involving entities](screencapture-security-microsoft-casesv2-incident-5-2026-12-07-15_44_07.png)
+![Alerts in the incident](screencapture-security-microsoft-casesv2-incident-5-2026-12-07-15_45_32.png)
+![After Triage Esclation with note.](screencapture-security-microsoft-casesv2-incident-5-2026-12-08-10_23_04.png)
+
+
 
 ## Author
 
