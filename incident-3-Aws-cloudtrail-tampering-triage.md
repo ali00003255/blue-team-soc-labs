@@ -31,12 +31,22 @@
 4. **Evaluated TP vs. FP:** Classified as a **True Positive** due to missing MFA, `ROGUE` principal ID, external source IP, and log-disabling actions.
 5. **Documented and escalated:** Recorded full evidence in the case notes and escalated to Tier 2 / Cloud Security rather than closing the case.
 
- ## Proof of Work
- 
-
-
 ## Recommended Tier 2 / Cloud IR Actions
 - Confirm whether any approved change window authorized `StopLogging` or `DeleteTrail` on `cloudtrail.amazonaws.com` in `us-east-1`.
 - Contain IAM user `mirage` (`AIDAJEXAMPLE1ROGUE`), revoke active sessions, and inspect/disable any associated access keys or roles if unauthorized.
 - Re-enable CloudTrail logging and verify AWS Config or other security controls were not altered.
 - Hunt across CloudTrail and related logs for prior or follow-on actions by `mirage` or `198.51.100.42`.
+
+## Proof of work
+
+![Attack graph and case details](screencapture-security-microsoft-casesv2-2026-12-07-15_42_23.png)
+![Cases detail and involving entities](screencapture-security-microsoft-casesv2-incident-5-2026-12-07-15_44_07.png)
+![Alerts in the incident](screencapture-security-microsoft-casesv2-incident-5-2026-12-07-15_45_32.png)
+![After Triage Esclation with note.](screencapture-security-microsoft-casesv2-incident-5-2026-12-08-10_23_04.png)
+
+
+
+## Author
+
+**Muhammad Aliyan Waheed**
+Aspiring SOC Analyst (Tier 1) | Security+ | Microsoft xdr| Google Cybersecurity Professional Certificate
