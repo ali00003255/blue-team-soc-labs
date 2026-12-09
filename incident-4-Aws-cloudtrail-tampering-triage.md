@@ -39,10 +39,10 @@
 
 ## Proof of work
 
-![Attack graph and case details](screencapture-security-microsoft-casesv2-2026-12-07-15_42_23.png)
-![Cases detail and involving entities](screencapture-security-microsoft-casesv2-incident-5-2026-12-07-15_44_07.png)
-![Alerts in the incident](screencapture-security-microsoft-casesv2-incident-5-2026-12-07-15_45_32.png)
-![After Triage Esclation with note.](screencapture-security-microsoft-casesv2-incident-5-2026-12-08-10_23_04.png)
+![Attack graph and case details](screencapture-security-microsoft-casesv2-2026-12-08-15_03_59.png)
+![Cases detail and involving entities](screencapture-security-microsoft-casesv2-incident-10-2026-12-08-15_06_15.png)
+![Alerts Detail](screencapture-security-microsoft-alerts-sn0eb27092-aaac-4b6b-b0ff-47e7d9aa54e8-2026-12-08-15_07_28.png)
+![After Triage Esclation with note.](screencapture-security-microsoft-casesv2-incident-10-2026-12-09-12_32_13.png)
 
 
 
